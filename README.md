@@ -46,7 +46,7 @@ Me chamo Samuel da Rosa Raulino. Sou desenvolvedor desde meus 11 anos. Atuando n
     title="Java"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://img.icons8.com/3d-fluency/1200/java-coffee-cup-logo.jpg" 
+    src="https://images.icon-icons.com/1381/PNG/512/java_93883.png" 
 />
 
 <br/>
