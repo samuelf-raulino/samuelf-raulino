@@ -49,6 +49,15 @@ Me chamo Samuel da Rosa Raulino. Sou desenvolvedor desde meus 11 anos. Atuando n
     src="https://static.vecteezy.com/system/resources/previews/051/336/407/non_2x/java-programming-transparent-logo-free-png.png" 
 />
 
+<img 
+    align="left" 
+    alt="GML" 
+    title="GML"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="[https://static.vecteezy.com/system/resources/previews/051/336/407/non_2x/java-programming-transparent-logo-free-png.png](https://s3-new.macosicons.com/macosicons/parse/GameMaker_AGknj4tODE_lowResPng-0d37498250.png)" 
+/>
+
 <br/>
 <br/>
 
