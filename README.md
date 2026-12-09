@@ -38,7 +38,7 @@ Me chamo Samuel da Rosa Raulino. Sou desenvolvedor desde meus 11 anos. Atuando n
     title="Python"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg](https://cdn.iconscout.com/icon/free/png-256/free-java-logo-icon-svg-download-png-1720088.png" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
 />
 <img 
     align="left" 
@@ -46,7 +46,7 @@ Me chamo Samuel da Rosa Raulino. Sou desenvolvedor desde meus 11 anos. Atuando n
     title="Java"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+    src="https://img.icons8.com/3d-fluency/1200/java-coffee-cup-logo.jpg" 
 />
 
 <br/>
