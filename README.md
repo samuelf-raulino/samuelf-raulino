@@ -1,6 +1,6 @@
 # 👩🏻‍💻 Samuel da Rosa
 
-**`Desenvolvedora FullStack`**
+**`Desenvolvedor de Games e Websites`**
 
 Me chamo Samuel da Rosa Raulino. Sou desenvolvedor desde meus 11 anos. Atuando na programação de games e no desenvolvimento de websites.
 
